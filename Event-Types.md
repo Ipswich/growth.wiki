@@ -1,4 +1,3 @@
-# Event Types
 There are currently three event types in growth. Event types are the action that a schedule triggers.
 
 ### Output On
