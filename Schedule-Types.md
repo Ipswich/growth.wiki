@@ -1,5 +1,3 @@
-# Schedule Types
-
 In growth, there are several schedule types. Schedule types are loosely defined as the set of circumstances that trigger a given event.
 
 ### Time
