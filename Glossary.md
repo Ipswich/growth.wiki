@@ -12,6 +12,7 @@ Periodic schedules follow a specific periodic pattern with an initial start time
 
 ### Manual
 Manual schedules are executed immediately.
+___
 
 # Event Types
 There are currently three event types in growth. Event types are the action that a schedule triggers.
@@ -24,3 +25,4 @@ Turns an output off.
 
 ### Warn
 Sends an email to the user who set the schedule. This requires a sender email account to be added to the config file.
+___
