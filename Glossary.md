@@ -26,3 +26,11 @@ Turns an output off.
 ### Warn
 Sends an email to the user who set the schedule. This requires a sender email account to be added to the config file.
 ___
+
+# Miscellaneous
+
+### Sensor
+An input attached to the Arduino, which reports environmental data to the software for controlling the system.
+
+### Output 
+A device that is to be controlled by the system.
