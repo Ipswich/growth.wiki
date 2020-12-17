@@ -12,7 +12,7 @@ By default, the Arduino has no way to communicate with the javascript on the web
 3. Once you've launched the IDE and have it working on your board, go to `Sketch > Include Library > Manage Libraries` then search for "ConfigurableFirmata" and click on `Install` after selecting "ConfigurableFirmata" from the provided list.
 
 ## growth
-1. Clone latest version from github to your system: `git clone https://github.com/Ipswich/growth.git`
+1. Clone the latest version from github to your system: `git clone https://github.com/Ipswich/growth.git`
 2. Install dependencies: `cd growth && npm install`
 3. Run `SQL/schema.sql` on the MariaDB to create database structure.
 4. Run `SQL/default_data.sql` on the MariaDB to load default output types, schedule types, events, sensor types, and user. 
@@ -23,8 +23,8 @@ By default, the Arduino has no way to communicate with the javascript on the web
        * `"host": "localhost"`
        * `"user": "null"`
        * `"password": "null"`
-   * (optional) Lines to edit for "warn" functionality:
-       * `"service": "gmail"`
+   * (optional) Update the following lines for "warn" functionality:
+       * `"service": "gmail"` (see [here](https://nodemailer.com/smtp/well-known/) for list of services)
        * `"user": "null"`
        * `"pass": "null"`    
 6. Add a user by running stored procedure `addNewUser(username, hash, email)` on database
