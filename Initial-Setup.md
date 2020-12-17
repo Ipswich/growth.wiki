@@ -1,0 +1,31 @@
+growth was built on a Raspberry Pi, and so the following instructions are structured for that platform. That being said, it should be pretty much the same process regardless of platform. 
+
+## MariaDB
+
+
+## Arduino
+By default, the Arduino has no way to communicate with the javascript on the web server. To solve this, we use [ConfigurableFirmata](https://github.com/firmata/ConfigurableFirmata).
+
+1. Download and install the Arduino IDE (https://www.arduino.cc/en/software)
+2. After installation has completed, open up the Arduino IDE and plug in your Arduino board.
+   * You may need to select which board your IDE is connected to: `Tools > Port`
+3. Once you've launched the IDE and have it working on your board, go to `Sketch > Include Library > Manage Libraries` then search for "ConfigurableFirmata" and click on `Install` after selecting "ConfigurableFirmata" from the provided list.
+
+## growth
+1. Clone latest version from github to your system: `git clone https://github.com/Ipswich/growth.git`
+2. Install dependencies: `cd growth && npm install`
+3. Run `SQL/schema.sql` on the MariaDB to create database structure.
+4. Run `SQL/default_data.sql` on the MariaDB to load default output types, schedule types, events, sensor types, and user. 
+5. Create (or update) config.json. If it doesn't exist, config.json will be copied from default_config.json upon running the app for the first time. 
+   * Update the following lines with your board information:
+       * `"board": "mega"`
+   * Update the following lines with your database information:
+       * `"host": "localhost"`
+       * `"user": "null"`
+       * `"password": "null"`
+   * (optional) Lines to edit for "warn" functionality:
+       * `"service": "gmail"`
+       * `"user": "null"`
+       * `"pass": "null"`    
+6. Add a user by running stored procedure `addNewUser(username, hash, email)` on database
+    * hash is computed using bcrypt with 10 salt rounds. ([bcrypt-generator.com](bcrypt-generator.com))
