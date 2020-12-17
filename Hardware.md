@@ -2,7 +2,7 @@ Growth was designed to be run on compact electronics, with the intent of being r
 
 ### Computational
 * Raspberry Pi 4 2GB - Handles data processing, persistent storage, and web server functionality
-* Arduino Mega 2560 - Provides interface for Outputs and Sensors
+* Arduino Mega 2560 - Provides interface for outputs and sensors
 ### Outputs
 * Relays (SRD-05VDC-SL-C) - On/Off control of outputs
 * Opto-isolators (PC817X) - PWM control of low voltage control circuits
