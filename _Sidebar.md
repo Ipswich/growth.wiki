@@ -1,5 +1,5 @@
 * [Home](https://github.com/Ipswich/growth/wiki)
-* [Initial Setup](https://github.com/Ipswich/growth/initial-setup)
+* [Initial Setup](https://github.com/Ipswich/growth/Initial-Setup)
 * [Glossary](https://github.com/Ipswich/growth/wiki/Glossary)
   * [Schedule Types](https://github.com/Ipswich/growth/wiki/Glossary#schedule-types)
   * [Event Types](https://github.com/Ipswich/growth/wiki/Glossary#event-types)
