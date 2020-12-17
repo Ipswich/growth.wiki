@@ -1,5 +1,5 @@
 # Schedule Types
-There are currently three schedule types in growth. Schedule types are loosely defined as the set of circumstances that trigger a given event.
+There are currently four schedule types in growth. Schedule types are loosely defined as the set of circumstances that trigger a given event.
 
 ### Time
 Time schedules are triggered at a specific time, once per day.
