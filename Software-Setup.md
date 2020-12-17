@@ -1,4 +1,4 @@
-growth was built on a Raspberry Pi, and so the following instructions are structured for that platform. That being said, it should be pretty much the same process regardless of platform. 
+Growth was built on a Raspberry Pi, and so the following instructions are structured for that platform. That being said, it should be pretty much the same process regardless of platform. 
 
 ## MariaDB
 
