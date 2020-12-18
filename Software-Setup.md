@@ -1,7 +1,9 @@
 Growth was built on a Raspberry Pi, and so the following instructions are structured for that platform. That being said, it should be pretty much the same process regardless of platform. 
 
 ## MariaDB
-### phpMyAdmin (optional)
+1. Update and upgrade installed packages: `sudo apt update && sudo apt upgrade`
+2. Install MariaDB: `sudo apt install mariadb-server`
+3. After the package has been installed, secure and set up the database using `sudo mysql_secure_installation`, answering the prompts as necessary.
 
 
 ## Arduino
