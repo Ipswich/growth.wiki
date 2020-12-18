@@ -27,6 +27,7 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
 9. Done! Enter `exit;` into the MySQL prompt to leave.
 
 ## Growth (Part 2: Config)
+For more information regarding this file, click [here](https://github.com/Ipswich/growth/wiki/Configuration-Files#Config)
 1. Create (or update) `growth/config/config.json`. If it doesn't exist, config.json will be copied from default_config.json upon running the app for the first time.
    * Update the following line with your board information, acquired from [here](https://github.com/Ipswich/growth/wiki/Configuration-Files#Board-Mappings):
      ```
