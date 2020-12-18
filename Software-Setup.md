@@ -9,7 +9,9 @@ By default, the Arduino has no way to communicate with the javascript that runs 
 1. Download and install the Arduino IDE (https://www.arduino.cc/en/software)
 2. After installation has completed, open up the Arduino IDE and plug in your Arduino board.
    * You may need to select which board your IDE is connected to: `Tools > Port`
-3. Once you've launched the IDE and have it working on your board, go to `Sketch > Include Library > Manage Libraries` then search for "ConfigurableFirmata" and click on `Install` after selecting "ConfigurableFirmata" from the provided list.
+3. Once you've launched the IDE and have it connected to your board, go to `Sketch > Include Library > Manage Libraries` then search for "ConfigurableFirmata" and click on `Install` after selecting ConfigurableFirmata from the provided list.
+4. Now that ConfigurableFirmata is installed, navigate to the ConfigurableFirmata example sketch by navigating to `File > Examples > ConfigurableFirmata > ConfigurableFirmata`
+5. Upload the sketch to your board by selecting `Sketch > Upload`
 
 ## growth
 1. Clone the latest version from github to your system: `git clone https://github.com/Ipswich/growth.git`
