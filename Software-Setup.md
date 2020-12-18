@@ -60,8 +60,13 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
         }
       }
       ```
-
 For more information regarding this file, click [here](https://github.com/Ipswich/growth/wiki/Configuration-Files#Config)
 
+---
 
+At this point, growth should be functional, but empty.
+
+
+2. Add a user by running stored procedure `addNewUser(username, hash, email)` on database
+    * hash is computed using bcrypt with 10 salt rounds. ([bcrypt-generator.com](bcrypt-generator.com))
 
