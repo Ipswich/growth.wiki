@@ -43,7 +43,7 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
         ...
         }
       ```  
-   * (optional) Update the following lines for "warn" functionality. See [here](https://nodemailer.com/smtp/well-known/) for list of services:       
+   * (optional) Update the following lines for "warn" functionality. See [here](https://nodemailer.com/smtp/well-known/) for list of services. Both "user" and "pass" should have their values set to the respective credentials for an email account:       
       ```
       "nodemailer": {
         "service": "null",
