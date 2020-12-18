@@ -4,6 +4,9 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
 1. Update and upgrade installed packages: `sudo apt update && sudo apt upgrade`
 2. Install MariaDB: `sudo apt install mariadb-server`
 3. After the package has been installed, secure and set up the database using `sudo mysql_secure_installation`, answering the prompts as necessary.
+   * This completes the database installation - make note of your username and password for the next steps.
+4. Once you've set up a root user, log into the mysql console `mysql -u <username> -p <password>`.
+5. Create the database structure: `source <growth/SQL/schema.sql>`
 
 
 ## Arduino
