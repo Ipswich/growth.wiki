@@ -28,7 +28,7 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
 
 ## Growth (Part 2: Config)
 1. Create (or update) `growth/config/config.json`. If it doesn't exist, config.json will be copied from default_config.json upon running the app for the first time.
-   * Update the following line with your board information, acquired from [here](#):
+   * Update the following line with your board information, acquired from [here](https://github.com/Ipswich/growth/wiki/Configuration-Files#Board-Mappings):
      ```
      {
       "board": "null"
