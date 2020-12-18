@@ -4,7 +4,7 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
 
 
 ## Arduino
-By default, the Arduino has no way to communicate with the javascript on the web server. To solve this, we use [ConfigurableFirmata](https://github.com/firmata/ConfigurableFirmata).
+By default, the Arduino has no way to communicate with the javascript that runs the web server. To solve this, we use [ConfigurableFirmata](https://github.com/firmata/ConfigurableFirmata).
 
 1. Download and install the Arduino IDE (https://www.arduino.cc/en/software)
 2. After installation has completed, open up the Arduino IDE and plug in your Arduino board.
