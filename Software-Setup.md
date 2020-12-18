@@ -2,12 +2,16 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
 
 ## MariaDB
 1. Update and upgrade installed packages: `sudo apt update && sudo apt upgrade`
-2. Install MariaDB: `sudo apt install mariadb-server`
-3. After the package has been installed, secure and set up the database using `sudo mysql_secure_installation`, answering the prompts as necessary.
-   * This completes the database installation - make note of your username and password for the next steps.
-4. Once you've set up a root user, log into the mysql console `mysql -u <username> -p <password>`.
-5. Create the database structure: `source <growth/SQL/schema.sql>`
-
+2. Install mariaDB/MySQL: `sudo apt install mariadb-server`
+3. After the package has been installed, set up and secure the database using `sudo mysql_secure_installation`, answering the prompts as necessary.
+   * This completes the database installation. The next steps require the growth SQL schema.
+4. Once you've set up the root user, log into the mysql console: `mysql -u root -p <your_password>`.
+5. Create the database structure by running the schema on the MySQL server: `SOURCE <growth/SQL/schema.sql>`
+6. Add the default data to the database: `SOURCE default_data.sql`
+7. Create a user for the web server by running the following on the MySQL server: `CREATE USER 'growth_admin'@'localhost' IDENTIFIED BY '<different_password>';`
+   * This is the account with which the server will access the database - make note of your password. This will need to be updated in the config during the growth server setup.
+8. Grant the newly created user rights to the growth database: `GRANT ALL PRIVILEGES ON growth.* TO 'growth_admin'@'localhost';`
+9. Done! Enter `exit;` into the MySQL prompt to leave.
 
 ## Arduino
 By default, the Arduino has no way to communicate with the javascript that runs the web server. To solve this, we use [ConfigurableFirmata](https://github.com/firmata/ConfigurableFirmata).
@@ -26,15 +30,30 @@ By default, the Arduino has no way to communicate with the javascript that runs 
 3. Run `SQL/schema.sql` on the MariaDB to create database structure.
 4. Run `SQL/default_data.sql` on the MariaDB to load default output types, schedule types, events, sensor types, and user. 
 5. Create (or update) config.json. If it doesn't exist, config.json will be copied from default_config.json upon running the app for the first time. 
-   * Update the following lines with your board information:
-       * `"board": "mega"`
-   * Update the following lines with your database information:
-       * `"host": "localhost"`
-       * `"user": "null"`
-       * `"password": "null"`
-   * (optional) Update the following lines for "warn" functionality:
-       * `"service": "gmail"` (see [here](https://nodemailer.com/smtp/well-known/) for list of services)
-       * `"user": "null"`
-       * `"pass": "null"`    
+   * Update the following line with your board information, acquired from [here](#):
+     ```
+     {
+      "board": "null"
+       ...
+     }
+     ```
+   * Update the following line with your database password:  
+      ```
+      "database": {  
+        ... 
+        "password": "null"
+        ...
+        }
+      ```  
+   * (optional) Update the following lines for "warn" functionality. See [here](https://nodemailer.com/smtp/well-known/) for list of services:       
+      ```
+      "nodemailer": {
+        "service": "gmail",
+        "auth": {
+          "user": "null",
+          "pass": "null"
+        }
+      }
+      ```
 6. Add a user by running stored procedure `addNewUser(username, hash, email)` on database
     * hash is computed using bcrypt with 10 salt rounds. ([bcrypt-generator.com](bcrypt-generator.com))
