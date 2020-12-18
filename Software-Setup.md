@@ -42,6 +42,13 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
         "password": "null"
         ...
         }
+      ``` 
+   * Update the following line with a random string:  
+      ```{  
+        ... 
+        "jwt_secret": "pleaseChangeMe"
+        ...
+        }
       ```  
    * (optional) Update the following lines for "warn" functionality. See [here](https://nodemailer.com/smtp/well-known/) for list of services. Both "user" and "pass" should have their values set to the respective credentials for an email account:       
       ```
