@@ -64,7 +64,7 @@ For more information regarding this file, click [here](https://github.com/Ipswic
 
 ---
 
-At this point, growth should be functional, but empty.
+At this point, growth should be functional, but empty. Click [here](#) to go to System Setup.
 
 
 2. Add a user by running stored procedure `addNewUser(username, hash, email)` on database
