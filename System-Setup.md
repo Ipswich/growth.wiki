@@ -58,4 +58,4 @@ There are four stored procedures in the MySQL database that should be used to se
 
 If phpMyAdmin has been installed, these can be accessed and run through the `routines` tab in the phpMyAdmin interface.
 
-The stored procedures used in the script are explained [here](#).
+The stored procedures used in the script are explained [here](https://github.com/Ipswich/growth/wiki/Glossary#SQL-Commands).
