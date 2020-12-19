@@ -26,7 +26,7 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
 8. Grant the newly created user rights to the growth database: `GRANT ALL PRIVILEGES ON growth.* TO 'growth_admin'@'localhost';`
 9. Done! Enter `exit;` into the MySQL prompt to leave.
 
-#### phpmyadmin (optional)
+### phpmyadmin (optional)
 Phpmyadmin provides a graphical user interface for the use to use with the database. It is entirely optional, as everything it does can also be done through the MySQL command line; however, it is considerably more forgiving and easier to parse for someone unfamiliar with the MySQL command line.
 1. Now that the database server has been installed, phpmyadmin can be installed as a web interface: `sudo apt install phpmyadmin`
    * There will be prompts asking for user input. Apache2 is the default web server, and is what is recommended. It will also ask you to define a root password for phpmyadmin; this can be the same as the one you entered previously, but for security reasons, it is wise to use a different one.
