@@ -19,7 +19,7 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
 3. After the package has been installed, set up and secure the database using `sudo mysql_secure_installation`, answering the prompts as necessary.
    * This completes the database installation. The next steps require the growth SQL schema.
 4. Once you've set up the root user, log into the mysql console: `mysql -u root -p`, then enter the password.
-5. Create the database structure by running the schema on the MySQL server: `SOURCE ./growth/SQL/schema.sql`
+5. Create the database structure by running the schema on the MySQL server: `SOURCE ./SQL/schema.sql`
 6. Add the default data to the database: `SOURCE ./SQL/default_data.sql`
 7. Create a user for the web server by running the following on the MySQL server: `CREATE USER 'growth_admin'@'localhost' IDENTIFIED BY '<different_password>';`
    * This is the account with which the server will access the database - make note of your password. This will need to be updated in the config.
