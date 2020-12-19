@@ -27,7 +27,7 @@ This is used to add a new output type, which defines the characteristics of an o
 ### addNewOutput(outputTypeName, name, description)
 | Parameter | Accepted Values | Purpose |
 | --- | --- | ---|
-|`outputTypeName`| A valid outputType entered by `addNewOutputType`| Ties a specific output to a type, inheriting its PWM and PWMInversion values.
+|`outputTypeName`| A valid outputType entered by `addNewOutputType`.| Ties a specific output to a type, inheriting its PWM and PWMInversion values.
 | `outputName` | String of 64 characters or less. | Used to identify an output and label it in the system. |
 | `description` | String of 128 characters or less. | Used to describe an output. |
 ### addNewSensor(sensorModel, sensorType, location, units, hardwareID, protocol)
@@ -37,7 +37,7 @@ This is used to add a new output type, which defines the characteristics of an o
 |`sensorType`| String of 32 characters or less.| References a sensorType added during the initial setup.|
 |`location`| String of 64 characters or less.| Used to locate and reference a specific sensor.|
 |`units`| String of 16 characters or less.| Used to quantify sensor outputs, as each sensor reports data in different units.|
-|`hardwareID`| Integer | Used to associate sensors on the same chip; some chips (e.g. BME280) have multiple types of sensors on each chip. This value identifies that they all exist on the same hardware.|
+|`hardwareID`| Integer. | Used to associate sensors on the same chip; some chips (e.g. BME280) have multiple types of sensors on each chip. This value identifies that they all exist on the same hardware.|
 |`protocol`| String of 32 characters or less. | There are a variety of ways to communicate with sensors. This value ensures that the Arduino attempts to communicate with the sensor using the appropriate protocol.|
 
 Tested sensors can be found [here](#).
