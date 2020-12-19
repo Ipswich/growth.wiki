@@ -8,5 +8,8 @@ Growth was designed to be run on compact electronics, with the intent of being r
 * Opto-isolators (PC817X) - PWM control of low voltage control circuits
 * MOSFETS (RFP30N06LE) - Control of higher current DC power supply
 ### Sensors
-* Maxim DS18B20 - One-wire temperature sensor
-* Bosch BME280 - I2C temperature/humidity/pressure sensor
+Note that some sensors have multiple types on a single chip. A sensor with multiple types should have each type be added as its own row in the database with each entry using a common hardwareID.
+|Manufacturer|Model|Type|Protocol|
+|--- | --- | ---| --- |
+|Maxim|DS18B20|Temperature|ONEWIRE|
+|Bosch|BME280|Temperature/Pressure/Humidity|I2C|
