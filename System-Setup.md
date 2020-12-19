@@ -1,5 +1,15 @@
 As of this writing, there is no built-in way to setup the system; it all must be done through a MySQL interface. Much recommended is phpMyAdmin, but the inclusion of its installation is a bit beyond the scope of this guide.
 
+When adding sensors and outputs, please keep in mind:
+* Outputs and Sensors are mapped in the order that they are entered in the database. Order of entry matters for pin out.
+* Variable strength outputs will have their PWM pins mapped according to the order that they are stored in in the database.
+
+Functionally, what this means is that if you remove/disable an attached device in the database, the devices entered after it will change pins as well.
+
+## Initial System Setup
+Once the software has been setup, the database should be empty and ready to be populated. The easiest way to get the system ready to use is to upload a SQL script with your users, outputs, and sensors organized for your setup. An example script is present in `growth/SQL/example_setup.sql`.
+
+## SQL Commands
 There are four stored procedures in the MySQL data that should be used to setup the system:
 * `addNewOutputType(outputTypeName, PWM, PWMInversion, enabled)`
 * `addNewOutput(outputTypeName, name, description)`
