@@ -50,4 +50,12 @@ For more information regarding this file, click [here](https://github.com/Ipswic
 
 Once the config file has been filled out, software should run if started. However, the database is still empty and must have sensors and outputs emptied. As there is no interface to add sensors or outputs, first configuration is most easily done by creating a SQL script which contains all of your sensors, outputs, and users. An example script is present in `growth/SQL/example_setup.sql`.
 
+There are four stored procedures in the MySQL database that should be used to setup the system:
+* `addNewOutputType(outputTypeName, PWM, PWMInversion, enabled)`
+* `addNewOutput(outputTypeName, name, description)`
+* `addNewSensor(sensorModel, sensorType, location, units, hardwareID, protocol)`
+* `addNewUser(username, passhash, email)`
+
+If phpMyAdmin has been installed, these can be accessed and run through the `routines` tab in the phpMyAdmin interface.
+
 The stored procedures used in the script are explained [here](#).
