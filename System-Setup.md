@@ -2,7 +2,7 @@ As of this writing, there is no built-in way to setup the system; it all must be
 
 When adding sensors and outputs, please keep in mind:
 * Outputs and Sensors are mapped in the order that they are entered in the database. Order of entry matters for pin out.
-* Variable strength outputs will have their PWM pins mapped according to the order that they are stored in in the database.
+* Variable strength Outputs will have their PWM pins mapped according to the order that they are stored in in the database.
 
 Functionally, what this means is that if you remove/disable an attached device in the database, the devices entered after it will change pins as well.
 
