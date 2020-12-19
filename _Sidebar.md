@@ -1,5 +1,5 @@
 * [Home](https://github.com/Ipswich/growth/wiki)
-* [Hardware](https://github.com/Ipswich/growth/wiki/Hardware)
+* [Hardware](https://github.com/Ipswich/growth/wiki/Tested-Hardware)
 * [Software Setup](https://github.com/Ipswich/growth/wiki/Software-Setup)
 * [System Setup](https://github.com/Ipswich/growth/wiki/System-Setup)
 * [Configuration Files](https://github.com/Ipswich/growth/wiki/Configuration-Files)
