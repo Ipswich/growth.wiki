@@ -5,7 +5,7 @@ Growth was designed to be run on compact electronics, with the intent of being r
 * Arduino Mega 2560 - Provides interface for outputs and sensors
 ### Outputs
 * Relays (SRD-05VDC-SL-C) - On/Off control of outputs
-* Opto-isolators (PC817X) - PWM control of low voltage control circuits
+* Opto-isolators (PC817X) - PWM control of 10v control circuits
 * MOSFETS (RFP30N06LE) - Control of higher current DC power supply
 ### Sensors
 Note that some sensors have multiple types on a single chip. A sensor with multiple types should have each type be added as its own row in the database with each entry using a common hardwareID.
