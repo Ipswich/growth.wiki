@@ -38,7 +38,7 @@ This is used to add a new output type, which defines the characteristics of an o
 |`location`| String of 64 characters or less.| Used to locate and reference a specific sensor.|
 |`units`| String of 16 characters or less.| Used to quantify sensor outputs, as each sensor reports data in different units.|
 |`hardwareID`| Integer. | Used to associate sensors on the same chip; some chips (e.g. BME280) have multiple types of sensors on each chip. This value identifies that they all exist on the same hardware.|
-|`protocol`| String of 32 characters or less. | There are a variety of ways to communicate with sensors. This value ensures that the Arduino attempts to communicate with the sensor using the appropriate protocol.|
+|`protocol`| String of 32 characters or less. | There are a variety of ways for devices to communicate with sensors (e.g. I2C, ONEWIRE, ANALOG). This ensures that the appropriate method is used. Leave blank if no specific protocol.
 
 Tested sensors can be found [here](#).
 ### addNewUser(username, passhash, email)
