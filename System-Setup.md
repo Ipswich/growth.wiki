@@ -42,14 +42,13 @@ For more information regarding this file, click [here](https://github.com/Ipswic
 
 ### Sensors, Outputs, And Users
 
-Once the config file has been filled out, software should run if started. However, the database is still empty and must have sensors and outputs emptied. As there is no interface to add sensors or outputs, first configuration is most easily done by creating a SQL script which contains all of your sensors, outputs, and users. An example script is present in `growth/SQL/example_setup.sql`.
+Once the config file has been filled out, the software should run if started. However, the database is still empty and must have sensors and outputs added. As there is currently no interface to add sensors or outputs, first configuration is most easily done by creating a SQL script which contains all of your sensors, outputs, and users. An example script is present in `growth/SQL/example_setup.sql`.
 
 When adding sensors and outputs, please keep in mind:
-* Outputs and Sensors are mapped in the order that they are entered in the database. Order of entry matters for pin out.
-* Variable strength Outputs will have their PWM pins mapped according to the order that they are stored in in the database.
+* Outputs and Sensors are mapped to the Arduino in the order that they are entered in the database.
+* Likewise, variable strength Outputs will have their PWM pins mapped according to the order that they are stored in in the database.
 
-Functionally, what this means is that if you remove/disable an attached device in the database, the devices entered after it will change pins as well.
-
+Practically, what this means is that when the server reads devices from the database, it reads them in a queued order. Adding a new device adds it to the end of that queue; a newly added device will take the next available pin. As such, if you remove/disable a device in the database, the devices entered after it will move down a pin, filling in the created hole.
 
 There are four stored procedures in the MySQL database that should be used to setup the system:
 * `addNewOutputType(outputTypeName, PWM, PWMInversion, enabled)`
