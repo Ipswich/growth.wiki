@@ -36,5 +36,5 @@ Phpmyadmin provides a graphical user interface for the use to use with the datab
 
 ---
 
-At this point, growth should be functional, but empty. Click [here](https://github.com/Ipswich/growth/wiki/System-Setup) to go to System Setup.
+At this point, the growth software should be ready to be configured. Click [here](https://github.com/Ipswich/growth/wiki/System-Setup) to go to System Setup.
 
