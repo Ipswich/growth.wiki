@@ -33,4 +33,7 @@ ___
 An input attached to the Arduino, which reports environmental data to the software for controlling the system.
 
 ### Output 
-A device that is to be controlled by the system.
+An output attached to the Arduino, which is to be controlled by the system.
+
+### PWM
+Pulse-Width Modulation. A method to control power in a circuit by rapidly opening and closing a switch to regulate how much power is passed through the circuit. 
