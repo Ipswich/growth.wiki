@@ -25,18 +25,6 @@ Turns an output off.
 ### Warn
 Sends an email to the user who set the schedule. This requires a sender email account to be added to the config file.
 
-# Miscellaneous
-
-### Sensor
-An input attached to the Arduino, which reports environmental data to the software for controlling the system.
-
-### Output 
-An output attached to the Arduino, which is to be controlled by the system.
-
-### PWM
-Pulse-Width Modulation. A method to control power in a circuit by rapidly opening and closing a switch to regulate how much power is passed through the circuit. 
-
-
 # SQL Commands
 
 ### addNewOutputType(outputTypeName, PWM, PWMInversion, enabled)
@@ -70,3 +58,14 @@ Tested sensors can be found [here](https://github.com/Ipswich/growth/wiki/Tested
 |`username`| String of 32 characters or less. | Used to authenticate and identify a user.|
 |`passhash`| String of 60 characters or less. | Used to authenticate and identify a user. This value is a bcrypt hash with 10 salt rounds. [This](https://bcrypt-generator.com) is a useful tool for generating hashes.|
 |`email`| String of 255 characters or less. | This is the email address that will be sent a warning if the user creates a warn event.|
+# Miscellaneous
+
+### Sensor
+An input attached to the Arduino, which reports environmental data to the software for controlling the system.
+
+### Output 
+An output attached to the Arduino, which is to be controlled by the system.
+
+### PWM
+Pulse-Width Modulation. A method to control power in a circuit by rapidly opening and closing a switch to regulate how much power is passed through the circuit. 
+
