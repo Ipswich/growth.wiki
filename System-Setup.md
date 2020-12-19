@@ -1,10 +1,4 @@
-As of this writing, there is no built-in way to setup the system; it all must be done through a MySQL interface. Much recommended is phpMyAdmin, but the inclusion of its installation is a bit beyond the scope of this guide.
-
-When adding sensors and outputs, please keep in mind:
-* Outputs and Sensors are mapped in the order that they are entered in the database. Order of entry matters for pin out.
-* Variable strength Outputs will have their PWM pins mapped according to the order that they are stored in in the database.
-
-Functionally, what this means is that if you remove/disable an attached device in the database, the devices entered after it will change pins as well.
+As of this writing, there is no built-in way to setup the system; it all must be done through a MySQL interface. PhpMyAdmin is highly recommended.
 
 ## Initial System Setup
 There are two parts to setting up the system: the configuration file, and the initial Sensors and Outputs.
@@ -49,6 +43,13 @@ For more information regarding this file, click [here](https://github.com/Ipswic
 ### Sensors, Outputs, And Users
 
 Once the config file has been filled out, software should run if started. However, the database is still empty and must have sensors and outputs emptied. As there is no interface to add sensors or outputs, first configuration is most easily done by creating a SQL script which contains all of your sensors, outputs, and users. An example script is present in `growth/SQL/example_setup.sql`.
+
+When adding sensors and outputs, please keep in mind:
+* Outputs and Sensors are mapped in the order that they are entered in the database. Order of entry matters for pin out.
+* Variable strength Outputs will have their PWM pins mapped according to the order that they are stored in in the database.
+
+Functionally, what this means is that if you remove/disable an attached device in the database, the devices entered after it will change pins as well.
+
 
 There are four stored procedures in the MySQL database that should be used to setup the system:
 * `addNewOutputType(outputTypeName, PWM, PWMInversion, enabled)`
