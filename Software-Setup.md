@@ -29,8 +29,8 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
 1. Now that the database server has been installed, phpmyadmin can be installed as a web interface: `sudo apt install phpmyadmin`
    * There will be prompts asking for user input. Apache2 is the default web server, and is what is recommended. It will also ask you to define a root password for phpmyadmin; this can be the same as the one you entered previously, but for security reasons, it is wise to use a different one.
 2. After phpmyadmin is installed, it must be configured to run on the web server. To do this, we must add phpmyadmin to the list of things the web server is hosting. Open the config file through `sudo nano /etc/apache2/apache2.conf`, and add `Include /etc/phpmyadmin/apache.conf` to the end of the file. Save and exit, pressing `ctrl+x`, then `ctrl+y`, and finally `return`.
-3. Restart the web server service to make these changes take effect: `sudo service apache2 restart`
-4. Navigate to `<your raspberry pi's IP address>/phpmyadmin`, and login using the growth_admin account you created above. This should confirm that phpmyadmin is working.
+3. Restart the web server service to make these changes take effect: `sudo service apache2 restart`.
+4. Navigate to `<your_raspberry_pi's_IP address>/phpmyadmin`, and login using the `growth_admin` account you created above. This should confirm that phpmyadmin is working.
 
 
 ## Growth (Part 2: Config)
