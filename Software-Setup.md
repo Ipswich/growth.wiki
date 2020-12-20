@@ -33,6 +33,8 @@ Phpmyadmin provides a graphical user interface for the use to use with the datab
 2. After phpmyadmin is installed, it must be configured to run on the web server. To do this, we must add phpmyadmin to the list of things the web server is hosting. Open the config file through `sudo nano /etc/apache2/apache2.conf`, and add `Include /etc/phpmyadmin/apache.conf` to the end of the file. Save and exit, pressing `ctrl+x`, then `ctrl+y`, and finally `return`.
 3. Restart the web server service to make these changes take effect: `sudo service apache2 restart`.
 4. Navigate to `<your_raspberry_pi's_IP address>/phpmyadmin`, and login using the `growth_admin` account you created above. This should confirm that phpmyadmin is working.
+Note: Installing phpMyAdmin through apt does not necessarily install the most recent phpMyAdmin version, only the version prepared for the given Linux environment. This may cause some errors when performing actions through the phpMyAdmin interface. If you run into errors regarding `count()`, run the following: `sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
+` and then restart the server with `sudo service apache2 restart`.
 
 ---
 
