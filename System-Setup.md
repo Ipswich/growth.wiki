@@ -23,7 +23,7 @@ There are two parts to setting up the system: the configuration file, and the in
    * Update the following line with a random string:  
       ```{  
         ... 
-        "jwt_secret": "pleaseChangeMe"
+        "jwt_secret": "null"
         ...
         }
       ```  
