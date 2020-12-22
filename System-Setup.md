@@ -27,4 +27,4 @@ The stored procedures used in the script are explained [here](https://github.com
 1. Run growth server: `npm start`
 2. When you run the growth server for the first time, it will check the config to ensure that critical values have been added. If the board, database password, or jwt_secret have not been changed from their default values, the server will prompt you to populate their values and update the config for you. Additionally, the config check also checks if an email account has been entered for the warn function, and will similarly prompt you and update the config accordingly. If you do not add an email account, there is also an option to disable future email account checks for seamless starts.
 
-For more information regarding this file, click [here](https://github.com/Ipswich/growth/wiki/Configuration-Files#Config)
+For more information regarding the config file, click [here](https://github.com/Ipswich/growth/wiki/Configuration-Files#Config)
