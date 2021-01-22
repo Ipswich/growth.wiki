@@ -15,7 +15,7 @@ Output Types define a kind of output; each output must have a type. And output t
 Outputs define an individual output for the system. Each output has a type, order, name, and description.
 #### Sensors
 Sensors define an individual input device for the system. A sensor has a type, unit, location, model, protocol, address and hardwareID. Each sensing unit on a chip should be given its own sensor in the software, with a common hardwareID. For example, the BME280 contains humidity, pressure, and temperature sensors on a single chip; this would be three individual sensors all with the same hardwareID. Additionally, the address field is largely unused - this is primarily for replacing sensors (DS18B20), or adding sensors with a known address
-####Users
+#### Users
 A user is required to access the settings page or make changes to the system. This form facilitates adding additional users.
 
 When adding sensors and outputs, please keep in mind:
