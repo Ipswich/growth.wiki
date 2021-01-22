@@ -12,7 +12,7 @@ When you navigate to the growth website, at the bottom of the page in the footer
 #### Output Types
 Output Types define a kind of output; each output must have a type. And output type has three defining properties: a type, PWM, and PWM inversion.
 #### Outputs
-Outputs define an individual output for the system. Each output has a type, order, name, and description.
+Outputs define an individual output for the system. Each output has a type, order, name, and description. Order is purely cosmetic, and dictates the order in which outputs will appear in the app in descending order, with 0 at the bottom.
 #### Sensors
 Sensors define an individual input device for the system. A sensor has a type, unit, location, model, protocol, address and hardwareID. Each sensing unit on a chip should be given its own sensor in the software, with a common hardwareID. For example, the BME280 contains humidity, pressure, and temperature sensors on a single chip; this would be three individual sensors all with the same hardwareID. Additionally, the address field is largely unused - this is primarily for replacing sensors (DS18B20), or adding sensors with a known address
 #### Users
