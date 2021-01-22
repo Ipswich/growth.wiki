@@ -41,7 +41,7 @@ This is used to add a new output type, which defines the characteristics of an o
 |`outputTypeName`| A valid outputType entered by `addNewOutputType`.| Ties a specific output to a type, inheriting its PWM and PWMInversion values.
 | `outputName` | String of 64 characters or less. | Used to identify an output and label it in the system. |
 | `description` | String of 128 characters or less. | Used to describe an output. |
-### addNewSensor(sensorModel, sensorType, location, units, hardwareID, protocol)
+### addNewSensor(sensorModel, sensorType, location, units, hardwareID, protocol, address)
 | Parameter | Accepted Values | Purpose |
 | --- | --- | ---|
 |`sensorModel`| String of 64 characters or less.| Used to identify sensor drivers. Many sensors can use a generic driver, but some require specific drivers based on their model.|
@@ -50,6 +50,7 @@ This is used to add a new output type, which defines the characteristics of an o
 |`units`| String of 16 characters or less.| Used to quantify sensor outputs, as each sensor reports data in different units.|
 |`hardwareID`| Integer. | Used to associate sensors on the same chip; some chips (e.g. BME280) have multiple types of sensors on each chip. This value identifies that they all exist on the same hardware.|
 |`protocol`| String of 32 characters or less. | There are a variety of ways for devices to communicate with sensors (e.g. I2C, ONEWIRE, ANALOG). This ensures that the appropriate method is used. Leave blank if no specific protocol.
+|`address`| String of 64 characters or less. | Address for the given sensor. Many sensors do not have an address. One-wire devices will automatically be updated by the software. Generally speaking, leave blank. 
 
 Tested sensors can be found [here](https://github.com/Ipswich/growth/wiki/Tested-Hardware#Sensors).
 ### addNewUser(username, passhash, email)
