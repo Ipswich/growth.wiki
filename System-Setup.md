@@ -1,9 +1,14 @@
 ## Initial System Setup
-There are two parts to setting up the system: the initial Sensors and Outputs, and the configuration file.
+There are three parts to setting up the system: setting up the software to run automatically, the initial Sensors and Outputs, and the configuration file.
+
+### Software Persistence
+To keep the software running continuously and automatically, it is convenient to configure a service using systemd. From the growth directory, run `sudo cp ./startup/growth.service /etc/systemd/system/growth.service` to copy the service to the services folder. To enable the service, run `sudo systemctl enable growth.service && sudo service growth start."
+
+At this point the software should be running; navigate to `<your server's IP>:26420` to confirm.
 
 ### Sensors, Outputs, And Users
 
-At this point, the software should run if started. However, the database is still empty and must have sensors, outputs, and a user added.
+While the server should be functional and running, the database is still empty and must have a user, sensors, and outputs added.
 
 When you navigate to the growth website, at the bottom of the page in the footer is a `settings` link. Clicking on this will bring you to several forms that can be used to add output types, outputs, sensors and users. If this is the first time a user has visited the settings page, you will be prompted to setup a login prior to having access to these forms.
 
