@@ -4,7 +4,7 @@ There are three parts to setting up the system: setting up the software to run a
 ### Software Persistence
 To keep the software running continuously and automatically, it is convenient to configure a service using systemd. From the growth directory, run `sudo cp ./startup/growth.service /etc/systemd/system/growth.service` to copy the service to the services folder. To enable the service, run `sudo systemctl enable growth.service && sudo service growth start`.
 
-At this point the software should be running; navigate to `<your server's IP>:26420` to confirm.
+At this point the software should be running; navigate to `http://<your server's IP>:26420` to confirm.
 
 ### Sensors, Outputs, And Users
 
