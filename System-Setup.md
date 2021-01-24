@@ -12,7 +12,7 @@ While the server should be functional and running, the database is still empty a
 
 When you navigate to the growth website, at the bottom of the page in the footer is a `settings` link. Clicking on this will bring you to several forms that can be used to add output types, outputs, sensors and users. If this is the first time a user has visited the settings page, you will be prompted to setup a login prior to having access to these forms.
 
-##### Please note that, with the exception of adding users, changes will not take effect until the software is restarted. Click `restart server` to terminate the server; systemd or other process management tools should then able to restart the server.
+##### Please note that changes to outputs and sensors will not take effect until the software is restarted. Click `restart server` to terminate the server; systemd or other process management tools should then able to restart the server.
 
 #### Output Types
 Output Types define a kind of output; each output must have a type. And output type has three defining properties: a type, PWM, and PWM inversion.
