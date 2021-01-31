@@ -5,7 +5,7 @@ There are currently four schedule types in growth. Schedule types are loosely de
 Time schedules are triggered at a specific time, once per day.
 
 ### Sensor
-Sensor schedules are triggered when the associated sensor crosses the specified threshold.
+Sensor schedules are triggered when the associated sensor crosses the specified threshold. These will not run more than once per minute.
 
 ### Periodic
 Periodic schedules follow a specific periodic pattern with an initial start time, duration, and repeat timeout. They are initially triggered at the start time, turning on at the start of the duration and off at the end; the schedule will then repeat itself after the repeat timeout has elapsed.
