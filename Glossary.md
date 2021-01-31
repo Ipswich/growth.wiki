@@ -22,8 +22,11 @@ Turns an output on. If there is an output value, this also regulates the output 
 ### Output Off
 Turns an output off.
 
-### Warn
+### Email Warn
 Sends an email to the user who set the schedule. This requires a sender email account to be added to the config file.
+
+### Python Script
+Runs a python script. To add scripts, place them in the `./scripts` folder.
 
 # SQL Commands
 
