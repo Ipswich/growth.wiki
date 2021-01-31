@@ -12,5 +12,6 @@ When the server is run, growth reads in outputs and sensors from the database an
   * Periodic (run for a duration, then wait before running again)
   * Manual (trigger instantly, once)
 * Events:
-  * Output On/Off with PWM intensity control
+  * Output On/Off with optional PWM intensity control
   * Email warnings
+  * Python scripts
