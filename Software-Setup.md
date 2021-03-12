@@ -23,7 +23,7 @@ Growth was built on a Raspberry Pi, and so the following instructions are struct
 6. Add the default data to the database: `SOURCE ./SQL/default_data.sql`
 7. Create a user for the web server by running the following on the MySQL server: `CREATE USER 'growth_admin'@'localhost' IDENTIFIED BY '<different_password>';`
    * This is the account with which the server will access the database - make note of your password. This will need to be updated in the config.
-8. Grant the newly created user rights to the growth database: `GRANT ALL PRIVILEGES ON `growth`.* TO 'growth_admin'@'localhost';`
+8. Grant the newly created user rights to the growth database: ``GRANT ALL PRIVILEGES ON `growth`.* TO 'growth_admin'@'localhost';``
 9. Done! Enter `exit;` into the MySQL prompt to leave.
 
 ### phpmyadmin (optional)
